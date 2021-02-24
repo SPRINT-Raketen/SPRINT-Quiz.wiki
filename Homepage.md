@@ -1,1 +1,0 @@
-Dies ist die Startseite der Wiki-Seite der SPRINT-Raketen!
